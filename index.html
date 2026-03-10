@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Female Nature and Masculine Strategy | Bxtchesaintshit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+--black:#0a0a0a;--black-light:#141414;--black-lighter:#1e1e1e;
+--accent:#d946ef;--accent-light:#e879f9;--accent-dark:#c026d3;
+--white:#ffffff;--off-white:#f5f5f5;--grey:#2a2a2a;--text-grey:#999;
+--heading:'Space Grotesk',sans-serif;
+--body:'Inter',-apple-system,sans-serif;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--body);color:var(--white);line-height:1.7;background:var(--black);overflow-x:hidden}
+.container{max-width:720px;margin:0 auto;padding:0 24px}
+
+/* Logo */
+.logo-bar{padding:32px 0;text-align:center;border-bottom:1px solid var(--grey)}
+.logo-bar img{height:80px;width:auto}
+
+/* Hero */
+.hero{padding:80px 0 60px;text-align:center;border-bottom:1px solid var(--grey);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(217,70,239,.08) 0%,transparent 70%);pointer-events:none}
+.hero .container{position:relative;z-index:1}
+.badge{display:inline-block;font-family:var(--heading);font-size:.7rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--accent);padding:8px 16px;border:1px solid rgba(217,70,239,.3);border-radius:4px;margin-bottom:28px}
+h1{font-family:var(--heading);font-size:clamp(1.8rem,5vw,2.8rem);font-weight:700;line-height:1.15;margin-bottom:20px}
+h1 .red{color:var(--accent)}
+.subhead{font-size:1.1rem;color:rgba(255,255,255,.6);max-width:560px;margin:0 auto 40px;font-weight:300;line-height:1.7}
+
+/* Video */
+.video-section{padding:60px 0;background:var(--black-light);border-bottom:1px solid var(--grey)}
+.video-wrapper{position:relative;width:100%;max-width:640px;margin:0 auto;aspect-ratio:16/9;background:var(--black-lighter);border-radius:12px;overflow:hidden;border:1px solid var(--grey)}
+.video-wrapper iframe,.video-wrapper video{width:100%;height:100%;border:none}
+.video-placeholder{display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:rgba(255,255,255,.3);font-family:var(--heading);font-size:1rem;letter-spacing:1px}
+
+/* Pain Section */
+.pain{padding:80px 0;border-bottom:1px solid var(--grey)}
+.pain h2{font-family:var(--heading);font-size:clamp(1.4rem,3.5vw,2rem);font-weight:700;margin-bottom:32px;line-height:1.2}
+.pain-item{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.pain-item:last-child{border:none}
+.pain-item p{font-size:1rem;color:rgba(255,255,255,.75);line-height:1.7}
+.pain-item p strong{color:var(--white);font-weight:600}
+
+/* What You Learn */
+.learn{padding:80px 0;background:var(--black-light);border-bottom:1px solid var(--grey)}
+.learn h2{font-family:var(--heading);font-size:clamp(1.4rem,3.5vw,2rem);font-weight:700;margin-bottom:12px}
+.learn-sub{color:rgba(255,255,255,.5);margin-bottom:40px;font-size:.95rem}
+.module{background:var(--black-lighter);border:1px solid var(--grey);border-radius:8px;padding:28px;margin-bottom:16px}
+.module-num{font-family:var(--heading);font-size:.7rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.module h3{font-family:var(--heading);font-size:1.1rem;font-weight:600;margin-bottom:8px}
+.module p{font-size:.9rem;color:rgba(255,255,255,.6);line-height:1.6}
+
+/* Who This Is For */
+.who{padding:80px 0;border-bottom:1px solid var(--grey)}
+.who h2{font-family:var(--heading);font-size:clamp(1.4rem,3.5vw,2rem);font-weight:700;margin-bottom:32px}
+.who-list{list-style:none}
+.who-list li{padding:14px 0 14px 32px;position:relative;font-size:1rem;color:rgba(255,255,255,.75);line-height:1.6;border-bottom:1px solid rgba(255,255,255,.04)}
+.who-list li::before{content:'\2713';position:absolute;left:0;color:var(--accent);font-weight:700}
+.who-list li:last-child{border:none}
+
+/* Not For */
+.not-for{padding:60px 0;background:var(--black-light);border-bottom:1px solid var(--grey)}
+.not-for h2{font-family:var(--heading);font-size:1.3rem;font-weight:700;margin-bottom:24px;color:rgba(255,255,255,.7)}
+.not-list{list-style:none}
+.not-list li{padding:10px 0 10px 32px;position:relative;font-size:.95rem;color:rgba(255,255,255,.5);line-height:1.5}
+.not-list li::before{content:'\2717';position:absolute;left:0;color:rgba(255,255,255,.25)}
+
+/* CTA */
+.cta-section{padding:80px 0;text-align:center;border-bottom:1px solid var(--grey)}
+.cta-section h2{font-family:var(--heading);font-size:clamp(1.5rem,4vw,2.2rem);font-weight:700;margin-bottom:16px}
+.cta-sub{color:rgba(255,255,255,.5);margin-bottom:12px;font-size:.95rem}
+.price{font-family:var(--heading);font-size:3rem;font-weight:700;color:var(--white);margin-bottom:8px}
+.price-note{color:rgba(255,255,255,.4);font-size:.85rem;margin-bottom:32px}
+.btn{display:inline-block;padding:20px 48px;background:var(--accent);color:var(--white);font-family:var(--heading);font-weight:600;font-size:1.1rem;border-radius:6px;text-decoration:none;transition:all .3s;border:none;cursor:pointer;letter-spacing:.5px}
+.btn:hover{background:var(--accent-light);transform:translateY(-2px);box-shadow:0 8px 32px rgba(217,70,239,.4)}
+.spots{margin-top:20px;font-size:.85rem;color:var(--accent);font-family:var(--heading);font-weight:600;letter-spacing:1px}
+
+/* Details */
+.details{padding:60px 0;background:var(--black-light);border-bottom:1px solid var(--grey)}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:560px){.detail-grid{grid-template-columns:1fr}}
+.detail-card{background:var(--black-lighter);border:1px solid var(--grey);border-radius:8px;padding:24px}
+.detail-card .label{font-family:var(--heading);font-size:.7rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.detail-card .value{font-size:1rem;color:var(--white);font-weight:500}
+
+/* FAQ */
+.faq{padding:80px 0;border-bottom:1px solid var(--grey)}
+.faq h2{font-family:var(--heading);font-size:clamp(1.4rem,3.5vw,2rem);font-weight:700;margin-bottom:32px}
+.faq-item{padding:24px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.faq-item:last-child{border:none}
+.faq-q{font-family:var(--heading);font-size:1rem;font-weight:600;margin-bottom:8px;color:var(--white)}
+.faq-a{font-size:.9rem;color:rgba(255,255,255,.6);line-height:1.6}
+
+/* Final CTA */
+.final-cta{padding:100px 0;text-align:center;position:relative;overflow:hidden}
+.final-cta::before{content:'';position:absolute;bottom:-200px;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(217,70,239,.06) 0%,transparent 70%);pointer-events:none}
+.final-cta .container{position:relative;z-index:1}
+.final-cta h2{font-family:var(--heading);font-size:clamp(1.5rem,4vw,2.2rem);font-weight:700;margin-bottom:16px}
+.final-cta p{color:rgba(255,255,255,.5);margin-bottom:32px;font-size:.95rem}
+
+/* Footer */
+footer{padding:40px 0;text-align:center;font-size:.75rem;color:rgba(255,255,255,.25);border-top:1px solid var(--grey)}
+</style>
+</head>
+<body>
+
+<!-- LOGO -->
+<div class="logo-bar">
+<div class="container">
+<img src="https://shop.bxtchesaintshit.com/cdn/shop/files/IMG_0638.png?v=1767157398&width=3840" alt="Bxtchesaintshit">
+</div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<div class="badge">LIVE COURSE - ONLY 10 SPOTS</div>
+<h1>She's not <span class="red">testing</span> you.<br>She's <span class="red">diagnosing</span> you.</h1>
+<p class="subhead">And you keep failing the same test because nobody taught you what she's actually looking for. 8 live classes. No recordings. No replays. Just the operating system behind every interaction you've ever had with a woman.</p>
+</div>
+</section>
+
+<!-- VIDEO -->
+<section class="video-section">
+<div class="container">
+<div class="video-wrapper">
+<!-- REPLACE: Embed Jake's video here -->
+<!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
+<div class="video-placeholder">[ JAKE'S VIDEO GOES HERE ]</div>
+</div>
+</div>
+</section>
+
+<!-- PAIN SECTION -->
+<section class="pain">
+<div class="container">
+<h2>You already know something is off.</h2>
+
+<div class="pain-item">
+<p>You're doing "everything right." You're nice. You're available. You listen. You accommodate. <strong>And she's pulling away.</strong> Not because you're a bad guy. Because you're running a covert contract she never signed.</p>
+</div>
+
+<div class="pain-item">
+<p>She gets upset. You try to fix it with logic. You give her a solution. She gets more upset. <strong>You're crashing her operating system with yours.</strong> She processes the world completely differently than you do. And nobody told you that.</p>
+</div>
+
+<div class="pain-item">
+<p>You've read the books. You've watched the videos. You've tried "being more confident." <strong>None of it sticks because you're treating symptoms, not the structural leak.</strong> Confidence without behavioral awareness is just loud incompetence.</p>
+</div>
+
+<div class="pain-item">
+<p>Every dating coach tells you to "be yourself" or "be an alpha." <strong>Both are useless.</strong> One ignores the problem. The other gives you a mask to wear over the same broken patterns.</p>
+</div>
+</div>
+</section>
+
+<!-- WHAT YOU LEARN -->
+<section class="learn">
+<div class="container">
+<h2>What this course actually covers.</h2>
+<p class="learn-sub">8 live classes. March 14 through April 15. No theory. No motivation. Mechanics.</p>
+
+<div class="module">
+<div class="module-num">The Foundation</div>
+<h3>Her Biological Hardware</h3>
+<p>The two operating systems running underneath every male-female interaction. Why she processes the world "outside in" while you process it "inside out." Why your logical responses crash her system every time.</p>
+</div>
+
+<div class="module">
+<div class="module-num">The Diagnosis</div>
+<h3>Your Behavioral Leaks</h3>
+<p>The specific patterns you run that repel women without you knowing it. Covert contracts, approval-seeking loops, conflict avoidance. We identify yours and name them.</p>
+</div>
+
+<div class="module">
+<div class="module-num">The Mechanics</div>
+<h3>Female Nature Decoded</h3>
+<p>What "Can you open this jar?" actually means. Why her fear isn't weakness, it's armor. Why politeness is a survival strategy. The instinctual tests she runs on you daily and how to pass them without performing.</p>
+</div>
+
+<div class="module">
+<div class="module-num">The Correction</div>
+<h3>Behavioral Reprogramming</h3>
+<p>The clicker method. Stimulus recognition. Pattern interrupts. How to catch yourself in the loop and replace the behavior. This is not theory. This is a system you use daily until the old patterns are gone.</p>
+</div>
+
+<div class="module">
+<div class="module-num">Live Q&A</div>
+<h3>Your Situation. Real Answers.</h3>
+<p>Every class has live Q&A. Bring your real situation. The girl you're texting. The relationship that's failing. The date that went wrong. You get diagnosed and corrected in real time.</p>
+</div>
+</div>
+</section>
+
+<!-- WHO THIS IS FOR -->
+<section class="who">
+<div class="container">
+<h2>This is for you if:</h2>
+<ul class="who-list">
+<li>You keep attracting the same type of woman and getting the same result</li>
+<li>You've been told to "be more confident" and it hasn't changed anything</li>
+<li>You give more than you get in relationships and you're tired of it</li>
+<li>You know something is off but you can't see what it is</li>
+<li>You want to understand why women do what they do instead of just reacting to it</li>
+<li>You're done with surface-level dating advice that sounds good but changes nothing</li>
+</ul>
+</div>
+</section>
+
+<!-- NOT FOR -->
+<section class="not-for">
+<div class="container">
+<h2>This is not for you if:</h2>
+<ul class="not-list">
+<li>You want pickup lines or manipulation tactics</li>
+<li>You think the problem is women, not your behavior</li>
+<li>You're looking for motivation instead of correction</li>
+<li>You want to watch recordings on your own time (this is live or nothing)</li>
+</ul>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+<div class="container">
+<h2>Female Nature and Masculine Strategy</h2>
+<p class="cta-sub">8 live classes. March 14 through April 15, 2026.</p>
+<div class="price">$397</div>
+<p class="price-note">Less than you'll spend on dates this year that go nowhere.</p>
+<a href="https://shop.bxtchesaintshit.com/products/female-nature-course-signup-march-14-april-15?utm_source=vsl_page&utm_medium=landing_page&utm_campaign=drypowder_fnms" class="btn">ENROLL NOW</a>
+<p class="spots">LIMITED TO 10 STUDENTS</p>
+</div>
+</section>
+
+<!-- DETAILS -->
+<section class="details">
+<div class="container">
+<div class="detail-grid">
+<div class="detail-card">
+<div class="label">FORMAT</div>
+<div class="value">Live online classes</div>
+</div>
+<div class="detail-card">
+<div class="label">DATES</div>
+<div class="value">March 14 - April 15</div>
+</div>
+<div class="detail-card">
+<div class="label">CLASSES</div>
+<div class="value">8 sessions</div>
+</div>
+<div class="detail-card">
+<div class="label">PRICE</div>
+<div class="value">$397 one-time</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+<div class="container">
+<h2>Questions.</h2>
+
+<div class="faq-item">
+<div class="faq-q">Is this recorded?</div>
+<div class="faq-a">No. This is live only. You show up, you learn, you ask questions. If you miss a class, you miss a class. That's by design. This is for men who commit, not men who collect content.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">How is this different from your ebooks?</div>
+<div class="faq-a">The ebooks give you the frameworks. This course gives you me. Live. In real time. Diagnosing YOUR specific patterns and correcting them on the spot. Reading about behavioral leaks and having someone identify yours are two very different things.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">I've tried other dating coaches. Why is this different?</div>
+<div class="faq-a">Most coaches teach you what to DO. I teach you what you're doing WRONG. There's a difference. A doctor doesn't just hand you vitamins. He runs diagnostics first. That's what this is.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">What if I'm in a relationship?</div>
+<div class="faq-a">Even better. You're running these patterns on someone who's already committed to you. Understanding female nature doesn't just help you attract women. It helps you keep the one you have without driving her away with behaviors you don't even know you're doing.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">$397 is a lot.</div>
+<div class="faq-a">It's less than you'll spend on dinner dates this year that end with "I had a great time" and then silence. One behavioral correction can change your results within a week. This gives you 8 weeks of them.</div>
+</div>
+</div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+<div class="container">
+<h2>Stop repeating the same year.</h2>
+<p>10 spots. 8 classes. One decision.</p>
+<a href="https://shop.bxtchesaintshit.com/products/female-nature-course-signup-march-14-april-15?utm_source=vsl_page&utm_medium=landing_page&utm_campaign=drypowder_fnms" class="btn">ENROLL NOW - $397</a>
+<p class="spots">STARTS MARCH 14</p>
+</div>
+</section>
+
+<footer>
+<div class="container">
+&copy; 2026 Bxtchesaintshit. All rights reserved.
+</div>
+</footer>
+
+</body>
+</html>
